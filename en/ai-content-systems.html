@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI content at scale is a systems problem, not a writing problem | Depth of Field</title>
+<meta name="description" content="Why AI content quality falls apart as volume grows, and what to build instead of a better prompt.">
+<link rel="canonical" href="https://depthoffield.fr/en/ai-content-systems.html">
+<link rel="alternate" hreflang="fr" href="https://depthoffield.fr/fr/contenu-ia-systemes.html">
+<link rel="alternate" hreflang="en" href="https://depthoffield.fr/en/ai-content-systems.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Crimson+Pro:wght@400;500;600&family=Cinzel:wght@500;600&display=swap">
+<link rel="stylesheet" href="../assets/css/style.css">
+<style>:root{--dot:var(--gold-t);}</style>
+<script>try{var t=null,q=(location.search.match(/[?&]theme=(light|dark)/)||[])[1];try{t=localStorage.getItem('pvb-theme');}catch(e){}if(!t&&/^pvb-theme=/.test(window.name)){t=window.name.slice(10);}if(q){t=q;try{localStorage.setItem('pvb-theme',q);}catch(e){}try{if(!window.name||/^pvb-theme=/.test(window.name)){window.name='pvb-theme='+q;}}catch(e){}}if(t==='light'){document.documentElement.setAttribute('data-theme','light');}}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="brand">Depth of Field<span> · Paul-Valentin Blasco</span></a>
+    <span class="lang-switch lang-switch-head"> <a href="ai-content-systems.html" class="active">EN</a><a href="../fr/contenu-ia-systemes.html">FR</a> </span>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <ul class="nav-links">
+      <li><a href="marketing-ai.html" data-pillar="marketing" class="current">AI Marketing</a></li>
+      <li><a href="gaming.html" data-pillar="gaming">Video games</a></li>
+      <li><a href="cinema.html" data-pillar="cinema">Cinema</a></li>
+      <li><a href="free-expression.html" data-pillar="free">Free expression</a></li>
+      <li><a href="about.html">About</a></li>
+      <li class="nav-right-mobile">
+        <button type="button" class="theme-toggle" aria-pressed="false" aria-label="Switch between dark mode and light reading mode" title="Light reading mode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+        <a href="contact.html" class="btn btn-solid">Work with me</a>
+      </li>
+    </ul>
+    <div class="nav-right">
+      <button type="button" class="theme-toggle" aria-pressed="false" aria-label="Switch between dark mode and light reading mode" title="Light reading mode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+        <span class="lang-switch">
+        <a href="ai-content-systems.html" class="active">EN</a><a href="../fr/contenu-ia-systemes.html">FR</a>
+      </span>
+      <a href="contact.html" class="btn btn-solid">Work with me</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-head" style="padding-bottom:24px;">
+    <div class="wrap">
+      <p class="tag">AI Marketing</p>
+      <h1>AI content at scale is a systems problem, not a writing problem</h1>
+      <p class="article-meta"><span>December 2026</span><span>·</span><span>6 min read</span></p>
+    </div>
+  </section>
+
+  <article class="wrap"><div class="article-body">
+    <p>A few months before the multiplayer game I was working on launched, my job was to pitch in-game event ideas to the game design team at weekly meetings: seasonal modes, limited-time content, anything that gave players a reason to come back once the game went live. Eventually I noticed a pattern in what got approved and what didn’t. Almost never did the strength of the idea itself decide it. What decided it was whether a clear rubric existed to judge it against.</p>
+
+    <p>I see exactly the same problem today, one notch up, in how AI content gets handled.</p>
+
+    <p>The default instinct is to treat AI content as a writing problem: write a better prompt, hire someone “who knows ChatGPT,” and the content will get better. It doesn’t. What actually breaks at scale isn’t the quality of the sentences. It’s the lack of a system around them: no consistent brief format, no criteria for what deserves to be published, no way to tell afterward which pieces worked and why, no mechanism for feeding that answer back into the next batch. You end up with a firehose of content that is fluent and aimless at the same time, technically correct and going nowhere in particular.</p>
+
+    <p>That pattern, a missing rubric rather than a weak idea, is what’s worth fixing.</p>
+
+    <p><strong>Set the criteria before you have to decide under pressure.</strong> That’s a conviction I took away from those weekly meetings, and it applies just as much to AI content: without a rubric defined in advance, a piece gets approved or rejected depending on the reviewer’s mood that day, not on its merits. A short, explicit checklist comes down to asking a few questions. Does this serve the audience we committed to serving? Does it say something new? Is the effort proportionate to the payoff? With a checklist like that, good ideas get judged on their merits instead of losing by default to whatever is easiest to approve.</p>
+
+    <p><strong>Voice consistency gets built upstream, not at review.</strong> The usual reaction to AI content that feels too generic is: “We need to review it more carefully.” That works once. It doesn’t hold up at volume: nobody can manually review dozens of pieces a month without burning out or slipping back into generic. What keeps a voice consistent at scale is how the content is prepared: a style reference that’s maintained and always given to the model, fixed constraints on structure and rhythm, and a short list of banned tics filtered out automatically before a human ever sees the draft. I build this as a real reusable component (the equivalent of a “skill” in Claude) instead of retyping the same instructions into every prompt. A prompt degrades the moment someone forgets to include those directions. A system, once it’s in place, doesn’t rely on any one person’s attention.</p>
+
+    <p><strong>That leaves automation, which deserves a rule of its own.</strong> It slots in between the steps, never in place of judgment. I use tools like n8n to move a piece automatically from “brief approved” to “first draft generated” to “awaiting review,” not to skip the review. The goal is to build the steps needed between “the idea exists” and “someone with the authority to decide looks at it,” so that the verdict rests on a reliable, rigorous process. Automation should remove the friction of getting a piece to the review stage. It should never remove the review stage itself.</p>
+
+    <p>This is the discipline that any capacity-limited production process needs sooner or later: decide what you’re optimizing for before speed catches you off guard, run the work through a defined process instead of case-by-case judgment calls, and keep a record of what happened after each decision so the next one is better informed. Generative AI created the illusion that this discipline was no longer necessary, as if a good enough model made the system pointless. The opposite is true. The better the model gets, the more the bottleneck shifts to a single question: do you have a system that can use it well?</p>
+
+    <p>If you’re evaluating a freelancer or an AI content agency, skip the question of how well they write. Ask what happens to a piece between the brief and publication, and after. If the honest answer is “I write it and send it,” you’re not buying a system. You’re buying one more fluent voice in a firehose that’s already overloaded and aimless.</p>
+  </div></article>
+
+  <div class="wrap"><div class="article-foot">
+    <a href="marketing-ai.html">← Back to AI Marketing</a>
+  </div></div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 Paul-Valentin Blasco</p>
+    <p><a href="contact.html">Contact me →</a></p>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
