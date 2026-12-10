@@ -1,22 +1,8 @@
 document.addEventListener('DOMContentLoaded', function () {
   // Mode lecture clair (préférence mémorisée quand le navigateur le permet)
   var root = document.documentElement;
-  // Le réglage voyage aussi dans l'adresse des liens internes : il survit ainsi même quand
-  // le navigateur ne garde rien en mémoire entre deux pages (aperçus intégrés, navigation privée).
-  function tagLinks(light) {
-    document.querySelectorAll('a[href]').forEach(function (a) {
-      var h = a.getAttribute('href');
-      if (!h || /^(https?:|mailto:|tel:|#|javascript:)/i.test(h) || /\.(docx|pdf|zip)(\?|#|$)/i.test(h)) return;
-      var hash = '', i = h.indexOf('#');
-      if (i > -1) { hash = h.slice(i); h = h.slice(0, i); }
-      h = h.replace(/([?&])theme=(light|dark)&?/, '$1').replace(/[?&]$/, '');
-      if (light) { h += (h.indexOf('?') > -1 ? '&' : '?') + 'theme=light'; }
-      a.setAttribute('href', h + hash);
-    });
-  }
   function syncToggles() {
     var light = root.getAttribute('data-theme') === 'light';
-    tagLinks(light);
     document.querySelectorAll('.theme-toggle').forEach(function (b) {
       b.setAttribute('aria-pressed', light ? 'true' : 'false');
     });
@@ -91,3 +77,22 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
 });
+
+/* Lien « Gérer mes cookies » / "Manage cookies" : rouvre la bannière (chargée via GTM).
+   Si elle n'est pas disponible (JavaScript bloqué, GTM bloqué), aucune mesure n'est active : on le dit. */
+(function () {
+  document.addEventListener('click', function (e) {
+    var link = e.target.closest ? e.target.closest('[data-cc-prefs]') : null;
+    if (!link) return;
+    e.preventDefault();
+    var cc = window.CookieConsent;
+    if (cc && typeof cc.showPreferences === 'function') {
+      cc.showPreferences();
+      return;
+    }
+    var original = link.getAttribute('data-label') || link.textContent;
+    link.setAttribute('data-label', original);
+    link.textContent = link.getAttribute('data-none') || '';
+    setTimeout(function () { link.textContent = original; }, 3500);
+  });
+})();

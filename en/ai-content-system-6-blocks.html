@@ -28,7 +28,7 @@
 <link rel="preload" href="../assets/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/style.css">
 <style>:root{--dot:var(--gold-t);}</style>
-<script>try{var t=null,q=(location.search.match(/[?&]theme=(light|dark)/)||[])[1];try{t=localStorage.getItem('pvb-theme');}catch(e){}if(!t&&/^pvb-theme=/.test(window.name)){t=window.name.slice(10);}if(q){t=q;try{localStorage.setItem('pvb-theme',q);}catch(e){}try{if(!window.name||/^pvb-theme=/.test(window.name)){window.name='pvb-theme='+q;}}catch(e){}}if(t==='light'){document.documentElement.setAttribute('data-theme','light');}}catch(e){}</script>
+<script>try{var t=null,m=location.search.match(/[?&]theme=(light|dark)/);try{t=localStorage.getItem('pvb-theme');}catch(e){}if(!t&&/^pvb-theme=/.test(window.name)){t=window.name.slice(10);}if(m){t=m[1];var s=location.search.replace(/([?&])theme=(light|dark)&?/,'$1').replace(/[?&]$/,'');if(window.history&&history.replaceState){history.replaceState(null,'',location.pathname+s+location.hash);}}if(t==='light'){document.documentElement.setAttribute('data-theme','light');}}catch(e){}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
