@@ -690,3 +690,113 @@ br.br-d{ display: none; }
 
 /* Sous-titre Expression libre : deux lignes sur ordinateur */
 .page-head p.sub-wide{ max-width: none; }
+
+/* =========================================================
+   Bannière de consentement (CookieConsent 3.3.1, chargée via GTM)
+   On ne définit ici que ses variables et quelques polices : les couleurs
+   suivent automatiquement le thème clair/sombre du site.
+   ========================================================= */
+html #cc-main{
+  --cc-font-family: var(--font-body);
+  --cc-modal-border-radius: 2px;
+  --cc-btn-border-radius: 0;
+  --cc-pm-toggle-border-radius: 999px;
+  --cc-modal-margin: 1rem;
+
+  --cc-bg: var(--surface);
+  --cc-primary-color: var(--text);
+  --cc-secondary-color: var(--text-dim);
+  --cc-link-color: var(--gold-t);
+  --cc-overlay-bg: rgba(13,21,16,0.72);
+  --cc-separator-border-color: var(--hairline);
+
+  --cc-btn-primary-bg: var(--gold);
+  --cc-btn-primary-color: #1b1608;
+  --cc-btn-primary-border-color: var(--gold);
+  --cc-btn-primary-hover-bg: var(--text);
+  --cc-btn-primary-hover-color: var(--ink);
+  --cc-btn-primary-hover-border-color: var(--text);
+
+  --cc-btn-secondary-bg: transparent;
+  --cc-btn-secondary-color: var(--text);
+  --cc-btn-secondary-border-color: var(--hairline-strong);
+  --cc-btn-secondary-hover-bg: var(--surface-2);
+  --cc-btn-secondary-hover-color: var(--gold-t);
+  --cc-btn-secondary-hover-border-color: var(--gold);
+
+  --cc-toggle-on-bg: var(--emerald);
+  --cc-toggle-off-bg: var(--text-faint);
+  --cc-toggle-on-knob-bg: #f7f1e3;
+  --cc-toggle-off-knob-bg: #f7f1e3;
+  --cc-toggle-readonly-bg: var(--surface-2);
+  --cc-toggle-readonly-knob-bg: var(--text-faint);
+  --cc-toggle-readonly-knob-icon-color: var(--surface);
+  --cc-toggle-enabled-icon-color: #f7f1e3;
+  --cc-toggle-disabled-icon-color: var(--surface);
+
+  --cc-cookie-category-block-bg: var(--surface-2);
+  --cc-cookie-category-block-border: var(--hairline);
+  --cc-cookie-category-block-hover-bg: var(--surface-2);
+  --cc-cookie-category-block-hover-border: var(--hairline-strong);
+  --cc-cookie-category-expanded-block-bg: transparent;
+  --cc-cookie-category-expanded-block-hover-bg: var(--surface-2);
+  --cc-section-category-border: var(--hairline);
+
+  --cc-footer-bg: var(--surface-2);
+  --cc-footer-color: var(--text-dim);
+  --cc-footer-border-color: var(--hairline);
+  --cc-webkit-scrollbar-bg: var(--hairline);
+  --cc-webkit-scrollbar-hover-bg: var(--hairline-strong);
+}
+html[data-theme="light"] #cc-main{
+  --cc-overlay-bg: rgba(35,30,20,0.45);
+  --cc-btn-primary-color: #1b1608;
+}
+html #cc-main .cm,
+html #cc-main .pm{ border: 1px solid var(--hairline-strong); box-shadow: 0 10px 40px rgba(0,0,0,0.35); }
+html #cc-main .cm__title,
+html #cc-main .pm__title{ font-family: var(--font-display); font-weight: 600; font-size: 1.35rem; letter-spacing: 0; }
+html #cc-main .cm__desc,
+html #cc-main .pm__section-desc{ font-size: 1rem; line-height: 1.55; }
+html #cc-main .cm__btn,
+html #cc-main .pm__btn{
+  font-family: var(--font-label); font-size: 0.74rem; font-weight: 600;
+  letter-spacing: 0.08em; text-transform: uppercase;
+  min-height: 44px;
+}
+html #cc-main .pm__section-title{ font-family: var(--font-display); font-weight: 600; }
+
+/* Page 404 : sans JavaScript, les deux langues s'affichent l'une sous l'autre */
+.nf[hidden]{ display: none; }
+.nf + .nf{ margin-top: 72px; padding-top: 56px; border-top: 1px solid var(--hairline); }
+.nf .cta-row{ margin: 34px 0 0; }
+.nf .lede{ margin-left: auto; margin-right: auto; }
+.nf[hidden] + .nf{ margin-top: 0; padding-top: 0; border-top: 0; }
+
+/* Pages légales (confidentialité) et liens de pied de page */
+.article-body.legal h2{ font-family: var(--font-display); font-weight: 600; font-size: 1.5rem; line-height: 1.25; margin: 40px 0 10px; color: var(--text); }
+.article-body.legal h2:first-child{ margin-top: 0; }
+.article-body.legal ul{ margin: 0 0 1.1em; padding-left: 1.25em; }
+.article-body.legal li{ margin: 0 0 .6em; line-height: 1.7; }
+.article-body.legal a{ color: var(--gold-t); text-underline-offset: 3px; }
+.article-body.legal code{ font-size: .92em; }
+.table-wrap{ overflow-x: auto; margin: 0 0 1.2em; }
+.article-body.legal table{ width: 100%; border-collapse: collapse; font-size: .98rem; }
+.article-body.legal th, .article-body.legal td{ text-align: left; padding: 10px 14px 10px 0; border-bottom: 1px solid var(--hairline); vertical-align: top; }
+.article-body.legal th{ font-family: var(--font-label); font-size: .74rem; letter-spacing: .08em; text-transform: uppercase; color: var(--text-faint); font-weight: 500; }
+mark.todo{ background: rgba(255, 190, 60, .28); color: inherit; padding: 0 3px; }
+.site-footer .linklike{ background: none; border: 0; padding: 0; margin: 0; font: inherit; letter-spacing: inherit; color: var(--text-dim); cursor: pointer; }
+.site-footer .linklike:hover{ color: var(--gold-t); }
+.site-footer .linklike:focus-visible, .site-footer a:focus-visible{ outline: 2px solid var(--gold-t); outline-offset: 3px; }
+.article-body.legal p, .article-body.legal li{ font-size: 1.04rem; line-height: 1.75; }
+.article-body.legal p{ margin: 0 0 1em; }
+@media (max-width: 640px){
+  .article-body.legal p, .article-body.legal li{ font-size: 1.02rem; }
+  .article-body.legal th, .article-body.legal td{ padding-right: 8px; }
+  .article-body.legal th{ letter-spacing: .03em; font-size: .66rem; }
+  .article-body.legal table{ font-size: .92rem; }
+}
+.article-body.legal p:first-of-type{ font-size: 1.04rem; line-height: 1.75; }
+@media (max-width: 640px){ .article-body.legal p:first-of-type{ font-size: 1.02rem; } .article-body.legal th:first-child, .article-body.legal td:first-child{ padding-right: 4px; } .article-body.legal code{ font-size: .85em; } }
+.article-body.legal td code{ overflow-wrap: anywhere; }
+.article-body.legal h2{ margin-bottom: 18px; }

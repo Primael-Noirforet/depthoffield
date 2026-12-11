@@ -110,4 +110,24 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://depthoffield.fr/fr/systeme-contenu-ia-6-briques.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://depthoffield.fr/en/ai-content-system-6-blocks.html"/>
   </url>
+  <url>
+    <loc>https://depthoffield.fr/fr/confidentialite.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://depthoffield.fr/fr/confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://depthoffield.fr/en/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://depthoffield.fr/en/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://depthoffield.fr/fr/confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://depthoffield.fr/en/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://depthoffield.fr/fr/mentions-legales.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://depthoffield.fr/fr/mentions-legales.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://depthoffield.fr/en/legal-notice.html"/>
+  </url>
+  <url>
+    <loc>https://depthoffield.fr/en/legal-notice.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://depthoffield.fr/fr/mentions-legales.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://depthoffield.fr/en/legal-notice.html"/>
+  </url>
 </urlset>

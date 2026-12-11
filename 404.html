@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- consent-default-start -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    'analytics_storage': 'denied',
+    'ad_storage': 'denied',
+    'ad_user_data': 'denied',
+    'ad_personalization': 'denied',
+    'wait_for_update': 500
+  });
+</script>
+<!-- consent-default-end -->
+<!-- gtm-start -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-M3S5RQWK');</script>
+<!-- gtm-end -->
+<title>Page introuvable · Page not found | Depth of Field</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/img/favicon-48.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/crimson-pro-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/style.css?v=20261211">
+<script>try{var t=null,m=location.search.match(/[?&]theme=(light|dark)/);try{t=localStorage.getItem('pvb-theme');}catch(e){}if(!t&&/^pvb-theme=/.test(window.name)){t=window.name.slice(10);}if(m){t=m[1];var s=location.search.replace(/([?&])theme=(light|dark)&?/,'$1').replace(/[?&]$/,'');if(window.history&&history.replaceState){history.replaceState(null,'',location.pathname+s+location.hash);}}if(t==='light'){document.documentElement.setAttribute('data-theme','light');}}catch(e){}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a href="/fr/index.html" class="brand" id="brand">Depth of Field<span> · Paul-Valentin Blasco</span></a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <div class="nf" lang="fr" data-lang="fr">
+        <p class="eyebrow">Erreur 404</p>
+        <h1>Page introuvable</h1>
+        <p class="lede">Cette page n’existe pas ou a été déplacée.</p>
+        <p class="cta-row"><a href="/fr/index.html" class="btn btn-solid">Retour à l’accueil</a></p>
+      </div>
+      <div class="nf" lang="en" data-lang="en">
+        <p class="eyebrow">Error 404</p>
+        <h1>Page not found</h1>
+        <p class="lede">This page doesn’t exist or has been moved.</p>
+        <p class="cta-row"><a href="/en/index.html" class="btn btn-solid">Back to home</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 Paul-Valentin Blasco</p>
+  </div>
+</footer>
+<script>
+  (function () {
+    var path = location.pathname, lang;
+    if (path.indexOf('/en/') === 0) lang = 'en';
+    else if (path.indexOf('/fr/') === 0) lang = 'fr';
+    else lang = ((navigator.language || 'en').toLowerCase().indexOf('fr') === 0) ? 'fr' : 'en';
+    document.documentElement.setAttribute('lang', lang);
+    var blocks = document.querySelectorAll('.nf');
+    for (var i = 0; i < blocks.length; i++) {
+      if (blocks[i].getAttribute('data-lang') !== lang) blocks[i].hidden = true;
+    }
+    var brand = document.getElementById('brand');
+    if (brand) brand.setAttribute('href', '/' + lang + '/index.html');
+    document.title = lang === 'fr' ? 'Page introuvable | Depth of Field' : 'Page not found | Depth of Field';
+  })();
+</script>
+</body>
+</html>
