@@ -812,7 +812,7 @@ html #cc-main .pm--box{ height: auto; }
 /* Texte justifié sur écran large (essais, modèle, pages légales), avec césure automatique.
    Téléphone : alignement à gauche conservé. */
 @media (min-width: 700px){
-  .article-body p, .article-body li{
+  .article-body p, .article-body li, .about-layout p{
     text-align: justify; text-justify: inter-word;
     -webkit-hyphens: auto; hyphens: auto;
     hyphenate-limit-chars: 6 3 3;
