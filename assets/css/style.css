@@ -807,3 +807,17 @@ mark.todo{ background: rgba(255, 190, 60, .28); color: inherit; padding: 0 3px; 
 .article-body.legal td code{ overflow-wrap: anywhere; }
 .article-body.legal h2{ margin-bottom: 18px; }
 .article-body.legal p, .article-body.legal li{ text-wrap: wrap; }
+html #cc-main .pm--box{ height: auto; }
+
+/* Texte justifié sur écran large (essais, modèle, pages légales), avec césure automatique.
+   Téléphone : alignement à gauche conservé. */
+@media (min-width: 700px){
+  .article-body p, .article-body li{
+    text-align: justify; text-justify: inter-word;
+    -webkit-hyphens: auto; hyphens: auto;
+    hyphenate-limit-chars: 6 3 3;
+  }
+  .article-body .closing, .article-body .rule-pair p{
+    text-align: left; -webkit-hyphens: manual; hyphens: manual;
+  }
+}
