@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="refresh" content="0; url=./en/index.html">
+<meta http-equiv="refresh" content="0; url=./en/">
 <title>Depth of Field | Paul-Valentin Blasco</title>
 <meta name="description" content="Depth of Field, le site bilingue de Paul-Valentin Blasco : marketing IA, jeu vidéo et cinéma. / The bilingual site of Paul-Valentin Blasco: AI marketing, video games and cinema.">
 <link rel="alternate" hreflang="en" href="https://depthoffield.fr/en/">
@@ -16,13 +16,13 @@
   // Respect the visitor's browser language: French speakers land on /fr/,
   // everyone else gets the default English site.
   var lang = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
-  var target = lang.indexOf('fr') === 0 ? './fr/index.html' : './en/index.html';
+  var target = lang.indexOf('fr') === 0 ? './fr/' : './en/';
   window.location.replace(target);
 </script>
 </head>
 <body>
   <p>Redirecting… / Redirection en cours…
-    <a href="./en/index.html">English</a> · <a href="./fr/index.html">Français</a>
+    <a href="./en/">English</a> · <a href="./fr/">Français</a>
   </p>
 </body>
 </html>
